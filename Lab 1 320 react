@@ -1,0 +1,11 @@
+import Header from './Header';
+import SearchBar from './SearchBar';
+import EmployeeList from './EmployeeList';
+import HomePage from './Homepage';
+
+function HomePage((employee)) {
+    return (
+        <div className="homePage"></div>
+    )
+} 
+return 
